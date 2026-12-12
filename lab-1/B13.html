@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>B13</title>
+  </head>
+  <body>
+    <script>
+      function display(result) {
+        console.log(result);
+      }
+
+      function sum(a, b, callback) {
+        var ans = a + b;
+        display(ans);
+      }
+
+      function diff(a, b, callback) {
+        var ans = a - b;
+        display(ans);
+      }
+
+      sum(10, 20, display);
+      diff(10, 20, display);
+    </script>
+  </body>
+</html>
