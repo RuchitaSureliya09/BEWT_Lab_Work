@@ -6,10 +6,15 @@
     <title>A8</title>
   </head>
   <body>
+    <!-- 8.	Demonstrate JavaScript popup boxes (alert(), prompt() and confirm()) to accept a user's name and display a welcome message. -->
+
+    <h1 id="msg"></h1>
     <script>
-      let p = prompt("Enter greeting : ");
+      let p = prompt("Enter name : ");
       confirm(p);
-      alert("Good Bye !");
+      alert("Hello !");
+
+      document.getElementById("msg").innerHTML = "Welcome! " + p;
     </script>
   </body>
 </html>
