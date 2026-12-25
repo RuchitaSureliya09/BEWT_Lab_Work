@@ -3,7 +3,7 @@ const cores = os.cpus();
 
 console.log("Total CPU cores : ", cores.length);
 
-cores.forEach((core) => {
+cores.forEach((core,index) => {
   console.log(`Core ${index + 1} Model: ${core.model}`);
 });
 
