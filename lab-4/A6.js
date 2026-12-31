@@ -1,3 +1,9 @@
+// 6.  Write a program that prints:
+// ●   Operating system name
+// ●   Release version
+// ●   Platform
+// ●   Architecture
+
 const os = require("os");
 
 console.log("OS Name:", os.type());
