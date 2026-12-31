@@ -1,3 +1,5 @@
+// 5.	Create a new URL object with base, then append pathname and query, also print the final URL.
+
 // const myURL = new URL()
 const myURL = new URL("https://www.example2.com");
 
