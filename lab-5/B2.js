@@ -1,3 +1,5 @@
+// 2.	Write a program that uses child_process.spawn() to run the command to print files and folders of current directory.
+
 const { spawn } = require("child_process");
 
 const child = spawn("python", ["demo.py"]);
