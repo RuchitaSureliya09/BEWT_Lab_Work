@@ -1,3 +1,5 @@
+// 1.	Write a program that checks whether the given path is absolute or relative paths.
+
 const path = require("path");
 
 function valid(checkpath) {
